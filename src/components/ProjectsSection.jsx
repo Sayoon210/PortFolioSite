@@ -2,7 +2,7 @@ import ProjectCard from './ProjectCard';
 
 const ProjectsSection = ({ projects }) => {
   return (
-    <section id="projects" className="py-20">
+    <section id="projects" className="py-14">
       <div className="max-w-5xl mx-auto px-6">
         <h2 className="text-2xl font-bold mb-10">
           <span className="text-accent font-mono">#</span> Projects
