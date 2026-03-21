@@ -85,7 +85,7 @@ const HeroSection = ({ data, skills }) => {
 
       {/* Scroll Indicator */}
       <div 
-        className={`absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 transition-opacity duration-500 pointer-events-none ${
+        className={`absolute bottom-20 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 transition-opacity duration-500 pointer-events-none ${
           isScrolled ? 'opacity-0' : 'opacity-100'
         }`}
       >
