@@ -13,7 +13,7 @@ const portfolioData = {
     "[자기소개 1단락: 지원 동기 및 핵심  가치관. 예: C++과 Unreal Engine을 기반으로 최적화된 게임 클라이언트를 설계하고 구현하는 개발자입니다.]",
     "[자기소개 2단락: 협업 경험/책임감 어필. 예: 팀 프로젝트에서 일정 관리와 코드 리뷰를 주도하며 품질을 높이는 데 기여했습니다.]",
   ],
-  profileImage: "/profile.jpg",               // public/ 폴더에 프로필 이미지를 넣으세요
+  profileImage: "./profile.jpg",               // public/ 폴더에 프로필 이미지를 넣으세요
 
   // ── 인적 사항 및 링크 ─────────────────────────────────────
   info: {
@@ -48,10 +48,10 @@ const portfolioData = {
         PC 키보드 조작으로 블록을 밀고(Push) 당기며(Pull) 길을 만들어 목표 지점까지 등반해야 합니다.
         점점 차오르는 용암을 피하며 제트팩, 현재 높이, 용암과의 거리 등의 정보를 활용하여 탈출하는 것이 목표입니다.`,
       // 👉 대표 이미지: public/images/ 폴더에 넣고 경로 지정 (없으면 빈 문자열)
-      image: "/images/ppi-ppi-bot.png",
+      image: "./images/ppi-ppi-bot.png",
       // 👉 관련 PDF 문서: public/docs/ 폴더에 넣고 아래 배열에 추가 (없으면 빈 배열 [])
       docs: [
-        { name: "Final Design Document", path: "/docs/ppi-ppi-bot.pdf" },
+        { name: "Final Design Document", path: "./docs/ppi-ppi-bot.pdf" },
       ],
       highlights: [
         "[문제/상황] → [해결 방법 및 결과 (예: Nav Mesh 비동기 쿼리 적용으로 프레임 타임 16ms→8ms 개선)]",
